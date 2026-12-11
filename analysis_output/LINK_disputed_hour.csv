@@ -1,0 +1,12 @@
+,value
+perp_open,13.766
+perp_close,14.051
+trade_high,15.235
+mark_close,14.035
+oracle_previous,13.77
+liquidation_barrier,15.127056574387748
+max_observed_liquidation_mark,14.086
+max_observed_liquidation_trade,14.18
+sensitivity_high,14.086
+number_of_records,5.0
+short_close_records,3.0
