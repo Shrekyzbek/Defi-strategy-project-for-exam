@@ -1,0 +1,62 @@
+{
+  "venue": "Hyperliquid",
+  "collateral_asset": "USDC",
+  "snapshot_file_saved_at_utc": "2026-12-08T18:03:40Z",
+  "scope": "point_in_time_snapshot",
+  "historical_tiers_verified": false,
+  "maintenance_margin_formula": "position_notional_usdc * maintenance_margin_rate - maintenance_margin_deduction_usdc",
+  "sources": {
+    "api": "https://api.hyperliquid.xyz/info",
+    "method": "POST",
+    "body": {
+      "type": "meta"
+    },
+    "margin_tiers": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/margin-tiers"
+  },
+  "instruments": {
+    "ETH-PERP": {
+      "size_decimals": 4,
+      "max_leverage": 25,
+      "margin_table_id": 55,
+      "margin_table_description": "tiered 25x",
+      "tiers": [
+        {
+          "lower_bound_notional_usdc": 0,
+          "max_leverage": 25,
+          "initial_margin_rate_at_max_leverage": 0.04,
+          "maintenance_margin_rate": 0.02,
+          "maintenance_margin_deduction_usdc": 0.0
+        },
+        {
+          "lower_bound_notional_usdc": 100000000,
+          "max_leverage": 15,
+          "initial_margin_rate_at_max_leverage": 0.06666666666666667,
+          "maintenance_margin_rate": 0.03333333333333333,
+          "maintenance_margin_deduction_usdc": 1333333.33333333
+        }
+      ]
+    },
+    "LINK-PERP": {
+      "size_decimals": 1,
+      "max_leverage": 10,
+      "margin_table_id": 52,
+      "margin_table_description": "tiered 10x (2)",
+      "tiers": [
+        {
+          "lower_bound_notional_usdc": 0,
+          "max_leverage": 10,
+          "initial_margin_rate_at_max_leverage": 0.1,
+          "maintenance_margin_rate": 0.05,
+          "maintenance_margin_deduction_usdc": 0.0
+        },
+        {
+          "lower_bound_notional_usdc": 20000000,
+          "max_leverage": 5,
+          "initial_margin_rate_at_max_leverage": 0.2,
+          "maintenance_margin_rate": 0.1,
+          "maintenance_margin_deduction_usdc": 1000000.0
+        }
+      ]
+    }
+  }
+}

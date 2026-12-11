@@ -1,1 +1,0 @@
-# Defi-strategy-project-for-exam
