@@ -1,0 +1,28 @@
+{
+  "ETH": {
+    "rv_terciles": [
+      0.5248094419593193,
+      0.7856544024082538
+    ],
+    "max_consecutive_spot_close_fill": 0,
+    "oracle_raw_missing": 41,
+    "oracle_used_fallback": 41,
+    "hours": 8160,
+    "spot_open_filled": 0,
+    "spot_close_filled": 0,
+    "mark_filled": 65
+  },
+  "LINK": {
+    "rv_terciles": [
+      0.7731026365947425,
+      1.0708247497364738
+    ],
+    "max_consecutive_spot_close_fill": 5,
+    "oracle_raw_missing": 41,
+    "oracle_used_fallback": 41,
+    "hours": 8160,
+    "spot_open_filled": 656,
+    "spot_close_filled": 656,
+    "mark_filled": 65
+  }
+}
